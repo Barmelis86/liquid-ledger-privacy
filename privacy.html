@@ -3,71 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Liquid Ledger — Privacy Policy</title>
+<title>Level Ledger — Privacy Policy</title>
+<meta name="robots" content="index,follow">
 <style>
-  :root { --bg:#1a1410; --card:#221a14; --ink:#f4ece0; --muted:#c9bca8; --copper:#C8862F; }
-  body { font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink);
-         margin:0; line-height:1.6; }
+  :root { --bg:#15100a; --card:#221a14; --ink:#f4ece0; --muted:#c9bca8; --copper:#C8862F; --line:#3a2f22; }
+  *{box-sizing:border-box}
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); margin:0; line-height:1.65; }
   main { max-width:760px; margin:0 auto; padding:48px 24px 80px; }
-  h1 { font-size:1.9rem; margin:0 0 4px; }
-  h2 { font-size:1.2rem; margin:34px 0 8px; color:var(--copper); }
-  .sub { color:var(--muted); margin:0 0 8px; }
+  h1 { font-size:1.9rem; margin:0 0 4px; letter-spacing:-.01em; }
+  h2 { font-size:1.18rem; margin:34px 0 8px; color:var(--copper); }
+  .sub { color:var(--muted); margin:0 0 4px; }
+  .updated { color:var(--muted); font-size:.9rem; margin:0 0 8px; }
   p, li { color:var(--ink); }
   a { color:var(--copper); }
-  code { background:var(--card); color:var(--copper); padding:2px 6px; border-radius:5px; }
-  .updated { color:var(--muted); font-size:.9rem; }
+  ul { padding-left:20px; }
+  .back { display:inline-block; margin-top:28px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); }
 </style>
 </head>
 <body>
 <main>
-  <h1>Liquid Ledger — Privacy Policy</h1>
-  <p class="sub">Liquid Ledger by Bar_Melis</p>
-  <p class="updated">Last updated: 30 June 2026</p>
+  <h1>Level Ledger — Privacy Policy</h1>
+  <p class="sub">Level Ledger by Bar_Melis</p>
+  <p class="updated">Last updated: 8 July 2026</p>
 
-  <p>Liquid Ledger ("the app") is a bar and venue inventory-management client. The app connects to a
-  Liquid Ledger server operated by your venue, typically running on a computer on the venue's own local
-  network. This policy explains what the app accesses and how data is handled.</p>
+  <p>Level Ledger is an operating system for bars and venues. This policy covers both the
+  <strong>website</strong> (<a href="https://levelledger.bar">levelledger.bar</a>) and the
+  <strong>Level Ledger app</strong>. It explains what data we collect, why, and your rights.</p>
 
-  <h2>Who controls your data</h2>
-  <p>Your operational data (inventory, recipes, sales, staff records, movements) is stored on the
-  <strong>venue's own Liquid Ledger server</strong>, not by the app developer and not by Apple. The venue
-  operator is the controller of that data. We (Bar_Melis) provide the software; we do not host or receive
-  your venue's operational data through this app.</p>
+  <h2>The website & waitlist</h2>
+  <p>When you join the early-access waitlist or run the Waste Audit, you may give us your
+  <strong>email address</strong> (and, for the audit, the anonymous figures you enter). We use it for one
+  purpose: <strong>to contact you about Level Ledger's launch and early access</strong>. The legal basis is
+  your <strong>consent</strong>, given when you submit the form.</p>
+  <ul>
+    <li>Form submissions are processed by <strong>Formspree</strong>, which forwards them to us by email.</li>
+    <li>The site uses <strong>no cookies, no analytics, no advertising, and no third-party trackers</strong>.</li>
+    <li>We never sell or share your email. You can ask us to remove it at any time (see Contact).</li>
+  </ul>
+
+  <h2>The app — who controls your data</h2>
+  <p>Your venue's operational data (inventory, recipes, sales, staff records, stock movements) is stored on
+  <strong>your venue's own Level Ledger instance</strong>. The <strong>venue operator is the controller</strong>
+  of that data; Bar_Melis provides the software as a processor. Authentication uses a name and PIN verified by
+  your venue's instance.</p>
 
   <h2>Device capabilities the app uses</h2>
   <ul>
-    <li><strong>Camera</strong> — to scan product barcodes and to take documentation photos of station
-      setup and prep steps. Images are sent only to your venue server.</li>
-    <li><strong>NFC</strong> — to read the identifier of an NFC tag placed on a bottle or container.</li>
+    <li><strong>Camera</strong> — to scan barcodes and take documentation photos. Images go only to your venue instance.</li>
+    <li><strong>NFC</strong> — to read the identifier of a tag placed on a bottle or container.</li>
     <li><strong>Bluetooth</strong> — to read live weight from a connected scale (e.g. Acaia).</li>
-    <li><strong>Local Network</strong> — to communicate with your venue's Liquid Ledger server.</li>
+    <li><strong>Local Network</strong> — to communicate with your venue's Level Ledger instance.</li>
     <li><strong>Notifications</strong> — to deliver operational alerts (see below).</li>
   </ul>
-  <p>These capabilities are used only for the functions above and only while you use the app.</p>
-
-  <h2>Information we do not collect</h2>
-  <p>The app contains <strong>no analytics, no advertising, and no third-party trackers</strong>. We do not
-  collect, sell, or share personal information. Authentication uses a name and PIN that are verified by your
-  venue server, not by us.</p>
+  <p>These are used only for the functions above and only while you use the app. The app contains no analytics,
+  advertising, or third-party trackers.</p>
 
   <h2>Push notifications</h2>
-  <p>If you enable notifications, your device registers a token with Apple Push Notification service (APNs)
-  so your venue server can send operational alerts (for example, a station that needs attention). The token
-  identifies the device for delivery only and is not used to track you.</p>
+  <p>If you enable notifications, your device registers a token with the platform push service (e.g. Apple APNs)
+  so your venue instance can send operational alerts. The token is used for delivery only, not to track you.</p>
 
-  <h2>Data retention and deletion</h2>
-  <p>Because operational data lives on the venue's server, retention and deletion are controlled by the venue
-  operator. You can remove the app from your device at any time; uninstalling stops all access from that
-  device. To delete operational data, contact your venue administrator.</p>
+  <h2>Data retention & your rights</h2>
+  <p>Website: we keep your waitlist email until launch or until you ask us to delete it. Operational data lives
+  on the venue's instance, so its retention and deletion are controlled by the venue operator. Under the GDPR you
+  have the right to access, correct, or delete your personal data, and to withdraw consent — email us to exercise
+  these rights, or contact your venue administrator for operational data.</p>
 
   <h2>Children</h2>
-  <p>The app is a professional tool for venue staff and is not directed at children.</p>
+  <p>Level Ledger is a professional tool for venue staff and is not directed at children.</p>
 
   <h2>Changes</h2>
   <p>We may update this policy; the "last updated" date above will change accordingly.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: <a href="mailto:andreamelis114@gmail.com">andreamelis114@gmail.com</a></p>
+  <p>Questions or data requests: <a href="mailto:hello@levelledger.bar">hello@levelledger.bar</a></p>
+
+  <a class="back" href="https://levelledger.bar">← levelledger.bar</a>
 </main>
 </body>
 </html>
